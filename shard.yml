@@ -1,0 +1,10 @@
+name: ara5922
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Farm Animals Chronicler — Farmyard and corral diary (ARA 5922, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5922:
+    main: src/main.cr
